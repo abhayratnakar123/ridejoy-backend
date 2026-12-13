@@ -1,0 +1,297 @@
+[
+  {
+    "id": "kitty-texas-family",
+    "text": "I want to plan a western trip theme to Texas with my family so my hubby myself and our two kids one kid is 17 the other is nine",
+    "expect": {
+      "openEnded": true,
+      "states": [
+        "TX"
+      ],
+      "people": 4,
+      "themes": [
+        "ranch"
+      ]
+    }
+  },
+  {
+    "id": "kitty-out-west",
+    "text": "somewhere maybe Wyoming or Colorado Utah Montana somewhere out west in America for a cowboy adventure myself and my husband",
+    "expect": {
+      "openEnded": true,
+      "states": [
+        "WY",
+        "CO",
+        "UT",
+        "MT"
+      ],
+      "people": 2,
+      "themes": [
+        "ranch"
+      ]
+    }
+  },
+  {
+    "id": "kitty-i70",
+    "text": "I'm on i 70 through MO and need a horse hotel tonight for two horses",
+    "expect": {
+      "kind": "route",
+      "highway": "I-70",
+      "horses": 2,
+      "openEnded": false
+    }
+  },
+  {
+    "id": "kitty-mixed-levels",
+    "text": "So I want to find a horseback riding adventure for me and my hubby. The issue is that I'm an experienced rider and he is not he is a total beginner. Where could we go for both of us but that I'm not bored?",
+    "expect": {
+      "openEnded": true,
+      "people": 2,
+      "near": null
+    }
+  },
+  {
+    "id": "kitty-recommend",
+    "text": "recommend a trip for me",
+    "expect": {
+      "openEnded": true
+    }
+  },
+  {
+    "id": "kitty-york-day",
+    "text": "day rides near York",
+    "near": {
+      "latitude": 39.96,
+      "longitude": -76.73
+    },
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "York, PA"
+    }
+  },
+  {
+    "id": "route-basic",
+    "text": "Driving from Sioux Falls to Phoenix with 3 horses, leaving March 12",
+    "expect": {
+      "kind": "route",
+      "fromIncludes": "Sioux Falls",
+      "toIncludes": "Phoenix",
+      "horses": 3,
+      "openEnded": false
+    }
+  },
+  {
+    "id": "stalls-tonight",
+    "text": "stalls near Ocala tonight",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Ocala",
+      "openEnded": false,
+      "category": "overnight"
+    }
+  },
+  {
+    "id": "layover-amarillo",
+    "text": "Overnight stall near Amarillo tonight",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Amarillo",
+      "openEnded": false
+    }
+  },
+  {
+    "id": "ireland",
+    "text": "Bucket-list ride in Ireland",
+    "expect": {
+      "nearIncludes": "Ireland",
+      "category": "bucket_list"
+    }
+  },
+  {
+    "id": "va-weekend",
+    "text": "Weekend getaway with my horse in Virginia",
+    "expect": {
+      "horses": 1
+    }
+  },
+  {
+    "id": "nashville-provided",
+    "text": "Trail ride near Nashville where they provide the horses",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Nashville",
+      "horsesProvided": true
+    }
+  },
+  {
+    "id": "beach-getaway",
+    "text": "a fun getaway near the beach",
+    "expect": {
+      "openEnded": true,
+      "near": null,
+      "themes": [
+        "beach"
+      ]
+    }
+  },
+  {
+    "id": "mountains-cabin",
+    "text": "cabin retreat in the mountains",
+    "expect": {
+      "near": null,
+      "themes": [
+        "mountains"
+      ]
+    }
+  },
+  {
+    "id": "for-two",
+    "text": "weekend getaway for two",
+    "expect": {
+      "people": 2
+    }
+  },
+  {
+    "id": "romantic",
+    "text": "romantic weekend in Virginia",
+    "expect": {
+      "people": 2
+    }
+  },
+  {
+    "id": "asheville-two",
+    "text": "weekend getaway for 2 people near Asheville",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Asheville",
+      "people": 2
+    }
+  },
+  {
+    "id": "smokies",
+    "text": "weekend in the Smoky Mountains",
+    "expect": {
+      "nearIncludes": "Smoky"
+    }
+  },
+  {
+    "id": "wv",
+    "text": "stalls near West Virginia",
+    "expect": {
+      "nearIncludes": "West Virginia"
+    }
+  },
+  {
+    "id": "i80-ne",
+    "text": "on I-80 in Nebraska need stalls tonight",
+    "expect": {
+      "kind": "route",
+      "highway": "I-80"
+    }
+  },
+  {
+    "id": "i95-va",
+    "text": "driving I-95 through Virginia tomorrow with 3 horses",
+    "expect": {
+      "kind": "route",
+      "highway": "I-95",
+      "horses": 3
+    }
+  },
+  {
+    "id": "horse-hotel-a",
+    "text": "need a horse hotel tonight",
+    "expect": {
+      "horses": null,
+      "openEnded": false
+    }
+  },
+  {
+    "id": "new-england",
+    "text": "fall foliage ride somewhere in New England",
+    "expect": {
+      "openEnded": true,
+      "states": [
+        "VT"
+      ]
+    }
+  },
+  {
+    "id": "no-horse-lesson",
+    "text": "I don't have a horse but want a lesson this weekend near Lexington KY",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Lexington",
+      "horsesProvided": true
+    }
+  },
+  {
+    "id": "kids-pony",
+    "text": "pony rides for my 6 year old near Frederick MD",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Frederick"
+    }
+  },
+  {
+    "id": "cattle-drive",
+    "text": "we want to go on a real cattle drive next summer",
+    "expect": {
+      "openEnded": true,
+      "themes": [
+        "ranch"
+      ]
+    }
+  },
+  {
+    "id": "big-rig",
+    "text": "hauling a 40ft living quarters gooseneck from Dallas to Denver",
+    "expect": {
+      "kind": "route",
+      "bigRig": true
+    }
+  },
+  {
+    "id": "girls-trip",
+    "text": "girls trip with 4 friends and our horses to the beach",
+    "expect": {
+      "openEnded": true,
+      "themes": [
+        "beach"
+      ]
+    }
+  },
+  {
+    "id": "surprise",
+    "text": "surprise me",
+    "expect": {
+      "openEnded": true
+    }
+  },
+  {
+    "id": "where-go",
+    "text": "where should we go for our anniversary",
+    "expect": {
+      "openEnded": true,
+      "people": 2
+    }
+  },
+  {
+    "id": "kitty-i95-nc-to-sc",
+    "text": "I’m traveling on I 95 south right now I am in North Carolina and I would like to find a stop somewhere in South Carolina for tonight I have one horse",
+    "expect": {
+      "kind": "route",
+      "highway": "I-95",
+      "fromIncludes": "SC",
+      "toIncludes": "SC",
+      "horses": 1
+    }
+  },
+  {
+    "id": "kitty-i95-florence",
+    "text": "On i 95 in North Carolina currently headed south and need a place in Florence South Carolina",
+    "expect": {
+      "kind": "place",
+      "nearIncludes": "Florence, SC"
+    }
+  }
+]

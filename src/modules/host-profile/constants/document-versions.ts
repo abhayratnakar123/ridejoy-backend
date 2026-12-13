@@ -1,0 +1,4 @@
+export const TERMS_VERSION = process.env.TERMS_VERSION ?? '2026-04-01';
+export const PRIVACY_VERSION = process.env.PRIVACY_VERSION ?? '2026-04-01';
+export const BACKGROUND_CHECK_CONSENT_VERSION =
+  process.env.BACKGROUND_CHECK_CONSENT_VERSION ?? '2026-04-01';
